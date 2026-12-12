@@ -6,6 +6,9 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=flat-square&logo=jupyter&logoColor=white)
 ![Colab](https://img.shields.io/badge/Google-Colab-yellow?style=flat-square&logo=googlecolab&logoColor=white)
 
+
+![Credit scoring preview — CRISP-DM, ROC-AUC 0.7951](docs/preview.svg)
+
 A complete CRISP-DM credit-scoring pipeline: business understanding, data understanding, preparation, modeling, evaluation, and a deployment prototype, built for a Financial Technology midterm project. The notebook is leakage-safe, cost-aware, and honest about its limits.
 
 ## Dataset
