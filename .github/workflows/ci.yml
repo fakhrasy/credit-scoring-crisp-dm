@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate notebook JSON
+        run: python -c "import glob, json; files = glob.glob('**/*.ipynb', recursive=True); assert files, 'No notebooks found'; [json.load(open(path, encoding='utf-8')) for path in files]; print('Validated ' + str(len(files)) + ' notebook(s)')"
